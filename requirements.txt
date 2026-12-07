@@ -1,0 +1,10 @@
+faster-whisper>=1.0.3
+soundcard>=0.4.4
+numpy
+pyinstaller>=6.0
+
+# Per rielaborare gli appunti serve ALMENO UNO dei due:
+anthropic            # Claude (serve ANTHROPIC_API_KEY e internet) - qualita' migliore
+# llama-cpp-python   # modello locale offline (.gguf in models/llm/) - piu' lento
+#   se la compilazione fallisce su Windows prova:
+#   pip install llama-cpp-python --prefer-binary --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
